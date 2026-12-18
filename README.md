@@ -1,7 +1,7 @@
 lib-2010-2019-book
 ================
 Ivan Jacob Agaloos Pesigan
-2026-12-13 04:35:37
+2026-12-18 00:20:24
 
 <!-- README.md is generated from .setup/readme/README.Rmd. Please edit that file -->
 
@@ -263,6 +263,14 @@ there were no significance tests?* Psychology Press.
 Hayes, A. F. (2013). *Introduction to mediation, moderation, and
 conditional process analysis: A regression-based approach*. Guilford
 Press.
+
+</div>
+
+<div id="ref-He-Wu-Chen-2016" class="csl-entry">
+
+He, H., Wu, P., & Chen, D.-G. (Eds.). (2016). *Statistical causal
+inferences and their applications in public health research*. Springer
+International Publishing. <https://doi.org/10.1007/978-3-319-41259-7>
 
 </div>
 
@@ -603,6 +611,15 @@ mediation and interaction*. Oxford University Press.
 Ward, M. D., & Ahlquist, J. S. (2018). *Maximum likelihood for social
 science: Strategies for analysis*. Cambridge University Press.
 <https://doi.org/10.1017/9781316888544>
+
+</div>
+
+<div id="ref-Wei-2013" class="csl-entry">
+
+Wei, W. W. S. (2013). Time series analysis. In T. D. Little (Ed.), *The
+Oxford handbook of quantitative methods in psychology: Statistical
+analysis* (Vol. 2). Oxford University Press.
+<https://doi.org/10.1093/oxfordhb/9780199934898.013.0022>
 
 </div>
 
