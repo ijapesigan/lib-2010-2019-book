@@ -1,7 +1,7 @@
 lib-2010-2019-book
 ================
 Ivan Jacob Agaloos Pesigan
-2026-12-27 06:52:15
+2026-12-29 05:49:36
 
 <!-- README.md is generated from .setup/readme/README.Rmd. Please edit that file -->
 
@@ -620,6 +620,15 @@ Wei, W. W. S. (2013). Time series analysis. In T. D. Little (Ed.), *The
 Oxford handbook of quantitative methods in psychology: Statistical
 analysis* (Vol. 2). Oxford University Press.
 <https://doi.org/10.1093/oxfordhb/9780199934898.013.0022>
+
+</div>
+
+<div id="ref-Wiberg-Culpepper-Janssen-etal-2018" class="csl-entry">
+
+Wiberg, M., Culpepper, S., Janssen, R., González, J., & Molenaar, D.
+(Eds.). (2018). *Quantitative psychology: The 82nd annual meeting of the
+Psychometric Society, Zurich, Switzerland, 2017* (Vol. 233). Springer
+International Publishing. <https://doi.org/10.1007/978-3-319-77249-3>
 
 </div>
 
